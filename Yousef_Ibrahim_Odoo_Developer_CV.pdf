@@ -1,0 +1,607 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Annots [ 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R ]
+/Contents 12 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 13 0 R
+/F1-0 14 0 R
+/F2 15 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057linkedin\056com\057in\057yousef\055ibrahim\055148b48240)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 277.4418 763.6126 427.7218 773.2126 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057yousefemara09)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 434.2498 763.6126 530.7378 773.2126 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057yousefemara09\057odoo\055service\055center)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 244.0962 449.4126 437.7602 459.6126 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057yousefemara09\057odoo\055gym\055management)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 257.7812 383.5126 466.5412 393.7126 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057yousefemara09\057odoo\055restaurant\055orders)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 254.4747 307.4126 461.3477 317.6126 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057yousefemara09\057odoo\055hospital\055management)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 218.1032 240.7126 441.9762 250.9126 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057yousefemara09\057odoo\055real\055estate)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 267.7092 196.0126 446.2517 206.2126 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/Length 12799
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 48.51969 789.2126 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL 176.8781 0 Td (Yousef Ibrahim) Tj T* -176.8781 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 775.2126 cm
+q
+.266667 .266667 .266667 rg
+BT 1 0 0 1 0 3 Tm /F1 11 Tf 14 TL 192.5671 0 Td (Junior Odoo Developer) Tj T* -192.5671 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 773.2126 cm
+Q
+q
+1 0 0 1 48.51969 762.2126 cm
+q
+BT 1 0 0 1 0 3 Tm 16.01811 0 Td 11 TL /F1 8 Tf .266667 .266667 .266667 rg (Cairo, Egypt | +20 106 844 5037 | yemara539@gmail.com | ) Tj .121569 .227451 .372549 rg (linkedin.com/in/yousef-ibrahim-148b48240) Tj .266667 .266667 .266667 rg ( | ) Tj .121569 .227451 .372549 rg (github.com/yousefemara09) Tj T* -16.01811 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 744.2126 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 742.5126 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 688.5126 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.5 Tm /F1 8.5 Tf 10.2 TL (Junior Odoo Developer with a front-end development background and hands-on experience building custom Odoo 17 modules in) Tj T* (Python, XML, and PostgreSQL, including state workflows, security rules, QWeb reports, OWL components, and REST API /) Tj T* (webhook integrations. Delivered five end-to-end applications \(service center, gym, restaurant, hospital, real estate\) plus custom) Tj T* (modules for two agricultural-supplies clients as a freelancer, working directly with clients from requirements to post-delivery support.) Tj T* (Computer Science graduate \(GPA 3.6/4.0\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 670.5126 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 668.8126 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 645.4126 cm
+q
+BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 10 11.9 Tm .5 0 Td 10.2 TL /F2 8.5 Tf 0 0 0 rg (Odoo:) Tj /F1 8.5 Tf ( Odoo 17, custom module development, ORM, model inheritance, XML views \(Form, List, Kanban, Pivot, Graph\), OWL) Tj T* -0.5 0 Td (components, QWeb PDF reports, wizards, server actions, scheduled actions \(ir.cron\), ir.sequence, mail.thread / chatter) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 634.4126 cm
+q
+BT 1 0 0 1 1 1.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 10 1.7 Tm .5 0 Td 10.2 TL /F2 8.5 Tf 0 0 0 rg (Odoo Apps:) Tj /F1 8.5 Tf ( Sales, CRM) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 623.4126 cm
+q
+BT 1 0 0 1 1 1.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 10 1.7 Tm .5 0 Td 10.2 TL /F2 8.5 Tf 0 0 0 rg (Languages:) Tj /F1 8.5 Tf ( Python, SQL, JavaScript \(ES6+\), HTML5, CSS3) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 602.2126 cm
+q
+BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 10 11.9 Tm .5 0 Td 10.2 TL /F2 8.5 Tf 0 0 0 rg (Backend & API:) Tj /F1 8.5 Tf ( REST APIs \(controllers\), XML-RPC, webhook integrations, API key authentication, Excel export \(xlsxwriter\),) Tj T* -0.5 0 Td (Postman) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 591.2126 cm
+q
+BT 1 0 0 1 1 1.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 10 1.7 Tm .5 0 Td 10.2 TL /F2 8.5 Tf 0 0 0 rg (Database:) Tj /F1 8.5 Tf ( PostgreSQL, joins, aggregation, database design, SQL constraints) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 580.2126 cm
+q
+BT 1 0 0 1 1 1.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 10 1.7 Tm .5 0 Td 10.2 TL /F2 8.5 Tf 0 0 0 rg (Security:) Tj /F1 8.5 Tf ( access rights, record rules \(ir.rule\), group-based permissions, SQL injection prevention) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 569.2126 cm
+q
+BT 1 0 0 1 1 1.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 10 1.7 Tm .5 0 Td 10.2 TL /F2 8.5 Tf 0 0 0 rg (Testing & Tools:) Tj /F1 8.5 Tf ( TransactionCase unit tests, Git, GitHub, VS Code) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 551.2126 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (WORK EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 549.5126 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 536.3126 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F2 8.5 Tf 10.2 TL (Freelance Odoo Developer | Remote | March 2026 \226 Present) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 525.5126 cm
+q
+BT 1 0 0 1 1 1.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 1.7 Tm /F1 8.5 Tf 10.2 TL .5 0 Td (Delivered custom Odoo modules for two small-business clients in the agricultural supplies sector.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 504.3126 cm
+q
+BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 11.9 Tm /F1 8.5 Tf 10.2 TL .5 0 Td (Gathered requirements directly from clients and translated them into models, views, and backend logic tailored to each client's) Tj T* -0.5 0 Td (workflow.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 493.3126 cm
+q
+BT 1 0 0 1 1 1.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 1.7 Tm /F1 8.5 Tf 10.2 TL .5 0 Td (Configured access rights, record rules, and PDF/Excel reports for each client.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 482.3126 cm
+q
+BT 1 0 0 1 1 1.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 1.7 Tm /F1 8.5 Tf 10.2 TL .5 0 Td (Provided post-delivery support and fixes directly to clients.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 464.3126 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 462.6126 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 449.4126 cm
+q
+BT 1 0 0 1 0 1.7 Tm 10.2 TL /F2 8.5 Tf 0 0 0 rg (Service Center Management System \(Odoo 17\) | ) Tj .121569 .227451 .372549 rg (github.com/yousefemara09/odoo-service-center) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 438.6126 cm
+q
+BT 1 0 0 1 1 1.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 1.7 Tm /F1 8.5 Tf 10.2 TL .5 0 Td (Built a module for customers, vehicles, and service orders with a full state workflow and sequence-based references.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 417.4126 cm
+q
+BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 11.9 Tm /F1 8.5 Tf 10.2 TL .5 0 Td (Enforced business rules through Python constraints \(one open order per vehicle, technician workload cap, locked order lines after) Tj T* -0.5 0 Td (confirmation\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 396.2126 cm
+q
+BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 11.9 Tm /F1 8.5 Tf 10.2 TL .5 0 Td -0.04583 Tw (Implemented a cancellation wizard, a state-history model, technician/manager groups with record rules, and a QWeb report; wrote) Tj T* 0 Tw -0.5 0 Td (TransactionCase unit tests.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 383.5126 cm
+q
+BT 1 0 0 1 0 1.7 Tm 10.2 TL /F2 8.5 Tf 0 0 0 rg (Gym Subscription Management System \(Odoo 17\) | ) Tj .121569 .227451 .372549 rg (github.com/yousefemara09/odoo-gym-management) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 362.5126 cm
+q
+BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 11.9 Tm /F1 8.5 Tf 10.2 TL .5 0 Td (Built subscriber and package management with computed member status and automatic end-date calculation, plus a renewal) Tj T* -0.5 0 Td (wizard.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 341.3126 cm
+q
+BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 11.9 Tm /F1 8.5 Tf 10.2 TL .5 0 Td (Developed a REST API \(CRUD, pagination, API-key authorization\) and OWL dashboard components with live stats, search,) Tj T* -0.5 0 Td (filtering, and pagination.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 320.1126 cm
+q
+BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 11.9 Tm /F1 8.5 Tf 10.2 TL .5 0 Td (Found and fixed a SQL injection vulnerability in a raw-SQL endpoint by whitelisting columns and quoting identifiers with) Tj T* -0.5 0 Td (psycopg2.sql.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 307.4126 cm
+q
+BT 1 0 0 1 0 1.7 Tm 10.2 TL /F2 8.5 Tf 0 0 0 rg (Restaurant Order Management System \(Odoo 17\) | ) Tj .121569 .227451 .372549 rg (github.com/yousefemara09/odoo-restaurant-orders) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 296.6126 cm
+q
+BT 1 0 0 1 1 1.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 1.7 Tm /F1 8.5 Tf 10.2 TL .5 0 Td (Built tables, menu, and order management with a state workflow, chatter tracking, and a cancellation wizard.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 285.6126 cm
+q
+BT 1 0 0 1 1 1.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 1.7 Tm /F1 8.5 Tf 10.2 TL .5 0 Td (Automated order progression with a daily cron job and added a bulk-confirm server action.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 264.4126 cm
+q
+BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 11.9 Tm /F1 8.5 Tf 10.2 TL .5 0 Td (Integrated WhatsApp order submissions through a public webhook controller, removing the need for manual order entry;) Tj T* -0.5 0 Td (implemented manager/waiter security rules and a QWeb PDF report.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 253.4126 cm
+q
+BT 1 0 0 1 1 1.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 1.7 Tm /F1 8.5 Tf 10.2 TL .5 0 Td (Extended Odoo Sales \(sale.order\) with a manager-approval state and a cancellation-reason wizard.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 240.7126 cm
+q
+BT 1 0 0 1 0 1.7 Tm 10.2 TL /F2 8.5 Tf 0 0 0 rg (Hospital Management System \(Odoo 17\) | ) Tj .121569 .227451 .372549 rg (github.com/yousefemara09/odoo-hospital-management) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 229.9126 cm
+q
+BT 1 0 0 1 1 1.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 1.7 Tm /F1 8.5 Tf 10.2 TL .5 0 Td (Built departments, doctors, patients, appointments, and prescriptions with Many2one, One2many, and Many2many relations.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 208.7126 cm
+q
+BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 11.9 Tm /F1 8.5 Tf 10.2 TL .5 0 Td (Added a patient state workflow with history tracking, an appointment-creation wizard, authenticated REST API endpoints, and) Tj T* -0.5 0 Td (Excel export with xlsxwriter.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 196.0126 cm
+q
+BT 1 0 0 1 0 1.7 Tm 10.2 TL /F2 8.5 Tf 0 0 0 rg (Real Estate Property Management System \(Odoo 17\) | ) Tj .121569 .227451 .372549 rg (github.com/yousefemara09/odoo-real-estate) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 175.0126 cm
+q
+BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 11.9 Tm /F1 8.5 Tf 10.2 TL .5 0 Td (Built property and owner management with tags, chatter, a state workflow \(draft/sold/rejected/closed\) with history tracking and a) Tj T* -0.5 0 Td (change-state wizard, and Python and SQL UNIQUE constraints.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 153.8126 cm
+q
+BT 1 0 0 1 1 11.9 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 11.9 Tm /F1 8.5 Tf 10.2 TL .5 0 Td (Developed custom OWL list and form view components, QWeb PDF and XLSX reports, Arabic \(i18n\) translation, and a REST) Tj T* -0.5 0 Td (API; integrated with Sales and Accounting by extending sale.order, account.move, and res.partner; wrote TransactionCase tests.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 141.1126 cm
+q
+BT 1 0 0 1 0 1.7 Tm 10.2 TL /F2 8.5 Tf 0 0 0 rg (Odoo CRM & XML-RPC Practice \(Personal Projects\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 130.3126 cm
+q
+BT 1 0 0 1 1 1.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 1.7 Tm /F1 8.5 Tf 10.2 TL .5 0 Td (Hands-on experimentation with Odoo CRM and XML-RPC external API calls in personal projects.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 112.3126 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 110.6126 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 97.4126 cm
+q
+BT 1 0 0 1 0 1.7 Tm 10.2 TL /F2 8.5 Tf 0 0 0 rg (BSc in Computer Science and Information) Tj /F1 8.5 Tf ( | Faculty of Computers and Information, Zagazig University | Graduated 2024) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 87.2126 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 8.5 Tf 10.2 TL (GPA: 3.6 / 4.0 \(Excellent with Honors\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 69.2126 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (LANGUAGES) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 67.5126 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 54.3126 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 8.5 Tf 10.2 TL (Arabic \(Native\) | English \(Professional Working Proficiency\)) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.276 841.89 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 191.6597 88.9126 Tm
+( \174 Ranked 6th in the department) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+13 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000162 00000 n 
+0000000453 00000 n 
+0000000677 00000 n 
+0000000876 00000 n 
+0000001104 00000 n 
+0000001332 00000 n 
+0000001563 00000 n 
+0000001797 00000 n 
+0000002023 00000 n 
+0000014876 00000 n 
+0000014984 00000 n 
+0000015092 00000 n 
+trailer
+<<
+/Size 16
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+15205
+%%EOF
