@@ -785,6 +785,7 @@
   <div class="wrap footer-row">
     <span>© 2026 <span data-i18n="footerName">Yousef Ibrahim</span></span>
     <span data-i18n="footerNote">Built with HTML / CSS / JS — no framework</span>
+    <span id="visits" aria-live="polite">👁 <span data-i18n="visitsLabel">Visits</span>: <b id="visitCount">…</b></span>
   </div>
 </footer>
 
@@ -879,7 +880,7 @@
       contactDesc:"Write a note like an Odoo chatter message — your email app opens with it ready to send.",
       chatterLabel:"Chatter", chatterHint:"Leave your name, email and message below — I'll reply to you by email soon.",
       labelName:"Your Name", labelEmail:"Your Email", labelMessage:"Message", sendBtn:"Open in my email app",
-      footerName:"Yousef Ibrahim", footerNote:"Built with HTML / CSS / JS — no framework"
+      footerName:"Yousef Ibrahim", footerNote:"Built with HTML / CSS / JS — no framework", visitsLabel:"Visits"
     },
     ar: {
       downloadCv:"حمّل السيرة الذاتية", ytLabel:"YouTube", waLabel:"كلمني على واتساب",
@@ -969,7 +970,7 @@
       contactDesc:"اكتب رسالة زي شات Odoo — تطبيق الإيميل هيفتح عندك والرسالة جاهزة للإرسال.",
       chatterLabel:"الشات", chatterHint:"اكتب اسمك وإيميلك ورسالتك تحت — هرد عليك بالإيميل قريب.",
       labelName:"اسمك", labelEmail:"إيميلك", labelMessage:"الرسالة", sendBtn:"افتح في تطبيق الإيميل",
-      footerName:"يوسف ابراهيم", footerNote:"اتبنى بـ HTML / CSS / JS — من غير framework"
+      footerName:"يوسف ابراهيم", footerNote:"اتبنى بـ HTML / CSS / JS — من غير framework", visitsLabel:"عدد الزيارات"
     }
   };
 
@@ -1061,6 +1062,21 @@
     st.innerHTML = translations[currentLang].formOpened;
   });
 })();
+
+  /* Visit counter: +1 on every page load / reload (shared, server-side count) */
+  (function(){
+    var el=document.getElementById('visitCount'); if(!el) return;
+    var sources=[
+      ['https://abacus.jasoncameron.dev/hit/yousefemara09-portfolio/visits',function(d){return d.value;}],
+      ['https://api.counterapi.dev/v1/yousefemara09-portfolio/visits/up',function(d){return d.count;}]
+    ];
+    (function next(i){
+      if(i>=sources.length){ el.textContent='—'; return; }
+      fetch(sources[i][0]).then(function(r){ if(!r.ok) throw 0; return r.json(); })
+        .then(function(d){ var n=Number(sources[i][1](d)); if(!isFinite(n)) throw 0; el.textContent=n.toLocaleString('en-US'); })
+        .catch(function(){ next(i+1); });
+    })(0);
+  })();
 </script>
 
 </body>
